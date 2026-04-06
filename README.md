@@ -5,7 +5,6 @@
 <p><strong>Scrape any website — Cloudflare, DataDome, PerimeterX — using your real Chrome browser.</strong><br>
 No Selenium. No chromedriver. No browser patches. One dependency.</p>
 
-[![PyPI version](https://img.shields.io/pypi/v/cdp-scraper?color=blue&label=PyPI)](https://pypi.org/project/cdp-scraper/)
 [![Downloads](https://img.shields.io/github/downloads/GabHST/cdp-scraper/total?color=brightgreen)](https://github.com/GabHST/cdp-scraper/releases)
 [![Stars](https://img.shields.io/github/stars/GabHST/cdp-scraper?style=flat&color=yellow)](https://github.com/GabHST/cdp-scraper/stargazers)
 [![License](https://img.shields.io/github/license/GabHST/cdp-scraper?color=lightgrey)](LICENSE)
